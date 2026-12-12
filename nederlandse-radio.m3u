@@ -15,7 +15,7 @@ https://icecast.omroep.nl/funx-bb-mp3
 https://icecast.omroep.nl/radio2-sterrennl-mp3
 #EXTINF:-1 tvg-name="NPO Blend" tvg-logo="logos/npo-blend.jpg?v=4c971c99" group-title="NPO;Hiphop;Public Radio",NPO Blend
 https://icecast.omroep.nl/npoblend-bb-mp3
-#EXTINF:-1 tvg-name="Radio 538" tvg-logo="logos/radio-538.jpg?v=5a40b329" group-title="Commercieel",Radio 538
+#EXTINF:-1 tvg-name="Radio 538" tvg-logo="logos/radio-538.jpg?v=56d25006" group-title="Commercieel",Radio 538
 http://playerservices.streamtheworld.com/api/livestream-redirect/RADIO538AAC.aac
 #EXTINF:-1 tvg-name="538 Non-Stop" tvg-logo="logos/538-non-stop.jpg?v=d638f21f" group-title="Commercieel;Non-stop;Top40",538 Non-Stop
 https://playerservices.streamtheworld.com/api/livestream-redirect/TLPSTR09.mp3
@@ -175,7 +175,7 @@ https://uk1.streamingpulse.com/ssl/grollooradio
 http://streams.greenhost.nl:8080/oudemuziek
 #EXTINF:-1 tvg-name="Italo Power" tvg-logo="logos/italo-power.jpg?v=72000f7c" group-title="Overig",Italo Power
 http://stream.radioitalopower.com:10018/italopower
-#EXTINF:-1 tvg-name="Deep Radio" group-title="Ambient;Dance;Deep House",Deep Radio
+#EXTINF:-1 tvg-name="Deep Radio" tvg-logo="logos/deep-radio.jpg?v=60a0d6fc" group-title="Ambient;Dance;Deep House",Deep Radio
 http://stream.deep.radio/hd
 #EXTINF:-1 tvg-name="The Great American Songbook" group-title="Classic Hits;Crooner;Entertainer",The Great American Songbook
 http://tgas.dyndns.org:8001/;
